@@ -2,7 +2,9 @@
 
 **RouteVerify: Routing Interventions for Step-Level Verification in Mixture-of-Experts Models**
 
-Yucheng Du, Ryan A. Rossi, and Xiyang Hu
+[Yucheng Du](https://yucheng-du.github.io/), [Ryan A. Rossi](https://ryanrossi.com/), and [Xiyang Hu](https://xiyanghu.github.io/)
+
+**Accepted at ICLR 2027** · [OpenReview](https://openreview.net/forum?id=kCA5z6XrTF) · [arXiv:2611.25780](https://arxiv.org/abs/2611.25780)
 
 This repository contains the code and numerical observations for the nine-checkpoint intervention study, its representation probes, and the ProcessBench analysis. [MIT license and dataset sources](LICENSES.md)
 
@@ -36,7 +38,7 @@ python paper/verification_metrics/reproduce.py --output build/verification_metri
 
 The first three commands retain the reported 50,000 source-component bootstrap draws and write to `build/`. They cover all 1,170 window panels / 161,480 pair-level T values, 126 local-D / all-layer-output panels, and the nine-model full-step all-router D analysis. See [secondary analyses](secondary/README.md), [paper assets and result map](paper/README.md), and [analysis details](analysis/README.md) for their executable commands and exact scope.
 
-For Appendix L, see the [same-label placebo and donor surface gap](paper/appendix_l/placebo_surface/README.md) (Tables 17–18 and sensitivity analyses) and [routing changes](paper/appendix_l/routing/README.md) (Table 19). The [category-exclusion analysis](paper/category_exclusion/README.md) reproduces the 91 comparisons underlying the separate appendix paragraph. All run on CPU using the bundled observations.
+In [arXiv v3](https://arxiv.org/abs/2611.25780v3), Appendix H covers the [same-label placebo and donor surface gap](paper/appendix_l/placebo_surface/README.md) (Tables 15–16) and [routing changes](paper/appendix_l/routing/README.md) (Table 17). The release paths and [result map](paper/RESULT_MAP.md) retain the earlier numbering (Appendix L, Tables 17–19). The [category-exclusion analysis](paper/category_exclusion/README.md) reproduces all 91 comparisons. These checks run on CPU using the bundled observations.
 
 Refit the eight-model canonical interface probes from the included compact boundary features, without model weights, dataset text or GPU execution:
 
